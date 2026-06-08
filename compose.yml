@@ -1,0 +1,42 @@
+services:
+  mirakc:
+    build: ./
+    container_name: mirakc
+    init: true
+    restart: always
+    devices:
+      - /dev/px4video0:/dev/px4video0 #plexのチューナーの場合.
+      - /dev/px4video1:/dev/px4video1
+      - /dev/px4video2:/dev/px4video2
+      - /dev/px4video3:/dev/px4video3
+      - /dev/px4video4:/dev/px4video4
+      - /dev/px4video5:/dev/px4video5
+      - /dev/px4video6:/dev/px4video6
+      - /dev/px4video7:/dev/px4video7
+    volumes:
+      - /var/run/pcscd/pcscd.comm:/var/run/pcscd/pcscd.comm # for CAS
+      - ./conf/mirakc/config.yml:/etc/mirakc/config.yml:ro
+      - mirakc-epg:/var/lib/mirakc/epg
+      - miraview-html:/var/www/miraview:ro
+    environment:
+      TZ: Asia/Tokyo
+      RUST_LOG: info
+  miraview:
+    image: docker.io/mirakc/mirakc:alpine
+    container_name: miraview-loader
+    restart: "no"
+    volumes:
+      - miraview-html:/var/www/miraview
+    working_dir: /var/www/miraview
+    environment:
+      MIRAVIEW_VERSION: v0.1.2
+    entrypoint: ash
+    command: -c "curl -L https://github.com/maeda577/miraview/releases/download/$$MIRAVIEW_VERSION/build.tar.gz | tar -zxvf -"
+
+volumes:
+  mirakc-epg:
+    name: mirakc_epg
+    driver: local
+  miraview-html:
+    name: miraview_html
+    driver: local
