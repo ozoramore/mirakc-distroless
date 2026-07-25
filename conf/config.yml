@@ -1,0 +1,133 @@
+server:
+  addrs:
+    - http: 'mirakc:40772'
+epg:
+  cache-dir: /var/lib/mirakc/epg
+jobs:
+  update-schedules:
+    schedule: '0 7,37 * * * * *'
+channels:
+  - { type: GR, channel: T20, name: 'NHK総合・静岡' }
+  - { type: GR, channel: T13, name: 'NHKEテレ・静岡' }
+  - { type: GR, channel: T21, name: 'SBS' }
+  - { type: GR, channel: T22, name: 'テレビ静岡' }
+  - { type: GR, channel: T23, name: '静岡朝日テレビ' }
+  - { type: GR, channel: T25, name: 'Daiichi-TV' }
+  - { type: GR, channel: T26, name: 'テレビ愛知' }
+  - { type: GR, channel: T14, name: 'メ〜テレ' }
+  - { type: GR, channel: T16, name: 'CBCテレビ' }
+  - { type: GR, channel: T17, name: '中京テレビ' }
+  - { type: GR, channel: T28, name: 'NHK総合・津' }
+  - { type: GR, channel: T29, name: 'NHK総合・名古屋' }
+  - { type: GR, channel: T24, name: 'NHKEテレ・名古屋' }
+  - { type: BS, channel: BS15_0, name: 'NHK BS1' }
+  - { type: BS, channel: BS13_0, name: 'BS日テレ' }
+  - { type: BS, channel: BS01_0, name: 'BS朝日' }
+  - { type: BS, channel: BS01_1, name: 'BS-TBS' }
+  - { type: BS, channel: BS01_2, name: 'BSテレ東' }
+  - { type: BS, channel: BS13_1, name: 'BSフジ' }
+  - { type: BS, channel: BS03_0, name: 'WOWOWプライム' }
+  - { type: BS, channel: BS05_0, name: 'WOWOWライブ' }
+  - { type: BS, channel: BS05_1, name: 'WOWOWシネマ' }
+  - { type: BS, channel: BS15_1, name: 'BS10' }
+  - { type: BS, channel: BS15_2, name: 'BS10スターチャンネル' }
+  - { type: BS, channel: BS09_0, name: 'BS11' }
+  - { type: BS, channel: BS09_1, name: 'BS12 TwellV' }
+  - { type: BS, channel: BS13_2, services: [231, 232], name: '放送大学' }
+  - { type: BS, channel: BS21_2, name: 'グリーンチャンネル' }
+  - { type: BS, channel: BS03_1, name: 'BSアニマックス' }
+  - { type: BS, channel: BS19_1, name: 'J SPORTS 1' }
+  - { type: BS, channel: BS19_2, name: 'J SPORTS 2' }
+  - { type: BS, channel: BS19_3, name: 'J SPORTS 3' }
+  - { type: BS, channel: BS19_0, name: 'J SPORTS 4' }
+  - { type: BS, channel: BS03_2, name: 'BS釣りビジョン' }
+  - { type: BS, channel: BS21_0, name: 'WOWOWプラス' }
+  - { type: BS, channel: BS21_1, name: '日本映画専門チャンネル' }
+  - { type: BS, channel: BS23_0, name: 'ディズニーチャンネル' }
+  - { type: BS, channel: BS23_2, name: 'J:COM BS' }
+  - { type: BS, channel: BS23_1, name: 'BSよしもと' }
+  - { type: CS, channel: CS02, services: [296], name: 'TBSチャンネル1' }
+  - { type: CS, channel: CS02, services: [298], name: 'テレ朝チャンネル1' }
+  - { type: CS, channel: CS02, services: [299], name: 'テレ朝チャンネル2' }
+  - { type: CS, channel: CS02, services: [339], name: 'ディズニージュニア' }
+  - { type: CS, channel: CS04, services: [250], name: 'スカイA' }
+  - { type: CS, channel: CS04, services: [292], name: '時代劇専門チャンネル' }
+  - { type: CS, channel: CS04, services: [301], name: 'エンタメ～テレ' }
+  - { type: CS, channel: CS04, services: [323], name: 'MTV' }
+  - { type: CS, channel: CS06, services: [294], name: 'ホームドラマチャンネル' }
+  - { type: CS, channel: CS06, services: [324], name: 'ミュージック・エア' }
+  - { type: CS, channel: CS06, services: [329], name: '歌謡ポップスチャンネル' }
+  - { type: CS, channel: CS06, services: [331], name: 'カートゥーンネットワーク' }
+  - { type: CS, channel: CS06, services: [340], name: 'ディスカバリーチャンネル' }
+  - { type: CS, channel: CS06, services: [341], name: 'アニマルプラネット' }
+  - { type: CS, channel: CS06, services: [354], name: 'CNNj' }
+  - { type: CS, channel: CS06, services: [363], name: '囲碁・将棋チャンネル' }
+  - { type: CS, channel: CS08, services: [55],  name: 'ショップチャンネル' }
+  - { type: CS, channel: CS08, services: [218], name: '東映チャンネル' }
+  - { type: CS, channel: CS08, services: [318], name: 'Mnet' }
+  - { type: CS, channel: CS08, services: [349], name: '日テレNEWS24' }
+  - { type: CS, channel: CS10, services: [219], name: '衛星劇場' }
+  - { type: CS, channel: CS10, services: [317], name: 'KBS World' }
+  - { type: CS, channel: CS10, services: [800], name: 'スポーツライブ+' }
+  - { type: CS, channel: CS10, services: [801], name: 'スカチャン1' }
+  - { type: CS, channel: CS12, services: [254], name: 'GAORA SPORTS' }
+  - { type: CS, channel: CS12, services: [325], name: 'MUSIC ON!' }
+  - { type: CS, channel: CS12, services: [330], name: 'キッズステーション' }
+  - { type: CS, channel: CS12, services: [343], name: 'ナショナルジオグラフィック' }
+  - { type: CS, channel: CS14, services: [227], name: 'ザ・シネマ' }
+  - { type: CS, channel: CS14, services: [293], name: 'ファミリー劇場' }
+  - { type: CS, channel: CS14, services: [310], name: 'スーパー!ドラマTV' }
+  - { type: CS, channel: CS14, services: [342], name: 'ヒストリーチャンネル' }
+  - { type: CS, channel: CS16, services: [290], name: 'TAKARAZUKA SKY STAGE' }
+  - { type: CS, channel: CS16, services: [311], name: 'AXN海外ドラマ' }
+  - { type: CS, channel: CS16, services: [316], name: 'AXNミステリー' }
+  - { type: CS, channel: CS16, services: [321], name: 'スペースシャワーTVプラス' }
+  - { type: CS, channel: CS16, services: [333], name: 'AT-X' }
+  - { type: CS, channel: CS16, services: [353], name: 'BBCワールドニュース' }
+  - { type: CS, channel: CS18, services: [240], name: 'ムービープラス' }
+  - { type: CS, channel: CS18, services: [262], name: 'ゴルフネットワーク' }
+  - { type: CS, channel: CS18, services: [305], name: 'チャンネル銀河' }
+  - { type: CS, channel: CS18, services: [314], name: 'LaLa TV' }
+  - { type: CS, channel: CS20, services: [307], name: 'フジテレビONE' }
+  - { type: CS, channel: CS20, services: [308], name: 'フジテレビTWO' }
+  - { type: CS, channel: CS20, services: [309], name: 'フジテレビNEXT' }
+  - { type: CS, channel: CS20, services: [322], name: 'スペースシャワーTV' }
+  - { type: CS, channel: CS22, services: [161], name: 'QVC' }
+  - { type: CS, channel: CS22, services: [297], name: 'TBSチャンネル2' }
+  - { type: CS, channel: CS22, services: [312], name: 'FOX' }
+  - { type: CS, channel: CS22, services: [351], name: 'TBS NEWS' }
+  - { type: CS, channel: CS24, services: [223], name: 'チャンネルNECO' }
+  - { type: CS, channel: CS24, services: [257], name: '日テレジータス' }
+  - { type: CS, channel: CS24, services: [295], name: 'MONDO TV' }
+  - { type: CS, channel: CS24, services: [300], name: '日テレプラス' }
+tuners:
+  - name: 'PLEX PX-Q3PE5 (Terrestrial) #0'
+    types: [GR]
+    command: recisdb tune --device /dev/px4video2 --channel {{{channel}}} -
+  - name: 'PLEX PX-Q3PE5 (Terrestrial) #1'
+    types: [GR]
+    command: recisdb tune --device /dev/px4video3 --channel {{{channel}}} -
+  - name: 'PLEX PX-Q3PE5 (Terrestrial) #2'
+    types: [GR]
+    command: recisdb tune --device /dev/px4video6 --channel {{{channel}}} -
+  - name: 'PLEX PX-Q3PE5 (Terrestrial) #3'
+    types: [GR]
+    command: recisdb tune --device /dev/px4video7 --channel {{{channel}}} -
+  - name: 'PLEX PX-Q3PE5 (Satellite) #0'
+    types: [BS, CS]
+    command: recisdb tune --device /dev/px4video0 --channel {{{channel}}} {{{extra_args}}} -
+  - name: 'PLEX PX-Q3PE5 (Satellite) #1'
+    types: [BS, CS]
+    command: recisdb tune --device /dev/px4video1 --channel {{{channel}}} {{{extra_args}}} -
+  - name: 'PLEX PX-Q3PE5 (Satellite) #2'
+    types: [BS, CS]
+    command: recisdb tune --device /dev/px4video4 --channel {{{channel}}} {{{extra_args}}} -
+  - name: 'PLEX PX-Q3PE5 (Satellite) #3'
+    types: [BS, CS]
+    command: recisdb tune --device /dev/px4video5 --channel {{{channel}}} {{{extra_args}}} -
+onair-program-trackers:
+  gr:
+    local:
+      channel-types: [GR]
+      uses:
+        tuner: 'PLEX PX-Q3PE5 (Terrestrial) #0'
